@@ -1,0 +1,10 @@
+Stockfish 18 Lite single-threaded WASM
+Distributed from the stockfish npm package version 18.0.5.
+License: GNU General Public License v3.0, see Copying.txt.
+
+Corresponding Stockfish.js source revision:
+https://github.com/nmrugg/stockfish.js/tree/082eeba46b0c5f8f8065e5386750aa0ecfa2062c
+
+Stockfish upstream:
+https://github.com/official-stockfish/Stockfish
+Build instructions are in the corresponding Stockfish.js repository.

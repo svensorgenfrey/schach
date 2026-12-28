@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3e8d8">
+  <title>Schach</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="rotate-notice"><strong>Bitte Gerät drehen</strong><p>Das Schachbrett ist im Querformat verfügbar.</p></div>
+  <main>
+    <div class="game-layout">
+    <div class="table white-view">
+      <div class="board-frame">
+        <div id="board" class="board" role="group" aria-label="Schachbrett"></div>
+      </div>
+    </div>
+    <aside class="clock-panel" aria-label="Schachuhr und Zugzeiten">
+      <div class="player-status-row">
+        <section class="player-panel" id="player-b" aria-label="Spieler Schwarz">
+          <div class="status-top"><svg class="status-king piece-b" viewBox="0 0 48 48" aria-hidden="true"><path d="M22 6h4v4h4v4h-4v4c6-5 12 0 10 6l-5 9 5 4v4H12v-4l5-4-5-9c-2-6 4-11 10-6v-4h-4v-4h4Z"/><path class="detail" d="M24 18v12 M16 31h16 M16 35h16 M14 38h20"/></svg><span class="turn-indicator" aria-hidden="true"></span></div>
+          <div class="player-time" id="clock-b"><strong id="time-b">00:00</strong></div>
+        </section>
+        <section class="player-panel" id="player-w" aria-label="Spieler Weiß">
+          <div class="status-top"><svg class="status-king piece-w" viewBox="0 0 48 48" aria-hidden="true"><path d="M22 6h4v4h4v4h-4v4c6-5 12 0 10 6l-5 9 5 4v4H12v-4l5-4-5-9c-2-6 4-11 10-6v-4h-4v-4h4Z"/><path class="detail" d="M24 18v12 M16 31h16 M16 35h16 M14 38h20"/></svg><span class="turn-indicator" aria-hidden="true"></span></div>
+          <div class="player-time" id="clock-w"><strong id="time-w">00:00</strong></div>
+        </section>
+      </div>
+      <nav class="tools" aria-label="Partieaktionen">
+        <button id="undo" class="button utility" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 4 10l5 5M4 10h10a6 6 0 0 1 0 12" transform="translate(0 -2)"/></svg>
+          Zurück
+        </button>
+
+        <button id="draw" class="button utility">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14M5 15h14"/></svg>
+          Remis
+        </button>
+        <button id="resign" class="button utility">Aufgeben</button>
+          <div class="opening-menu">
+            <button id="computer-hint" class="button menu-toggle hint-button" aria-label="Zug vorschlagen" title="Zug vorschlagen">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 12-12 3 3L7 23z M14 10l3 3 M5 3v6 M2 6h6 M18 2v4 M16 4h4 M21 14v4 M19 16h4"/></svg>
+            </button>
+            <button id="menu-toggle" class="button menu-toggle" aria-label="Menü" aria-expanded="false" aria-controls="menu-items">•••</button>
+            <div id="menu-items" class="menu-items" hidden>
+              <button id="view-toggle" class="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 9a8 8 0 0 0-14-4L4 8m0-5v5h5M4 15a8 8 0 0 0 14 4l2-3m0 5v-5h-5"/></svg>
+                <span>Ansicht: Weiß</span>
+              </button>
+              <button id="open-puzzles" class="button">Schachaufgaben</button>
+              <button id="open-openings" class="button">Eröffnungen</button>
+              <button id="computer-game" class="button">Partie vs. Computer</button>
+              <button id="pgn-import" class="button">PGN importieren</button>
+              <button id="pgn-export" class="button">PGN exportieren</button>
+            </div>
+          </div>
+      </nav>
+
+      <div id="study-controls" class="study-controls" hidden>
+        <strong id="study-name"></strong>
+        <span id="study-progress"></span>
+        <div class="study-buttons">
+          <button id="study-prev" class="button">Voriger Zug</button>
+          <button id="study-next" class="button">Nächster Zug</button>
+          <button id="study-exit" class="button">Beenden</button>
+        </div>
+      </div>
+      <div id="puzzle-controls" class="study-controls" hidden>
+        <strong id="puzzle-name"></strong>
+        <span id="puzzle-feedback" role="status" aria-live="polite"></span>
+        <a id="puzzle-source" target="_blank" rel="noopener noreferrer">Ursprungspartie</a>
+        <div class="study-buttons">
+          <button id="puzzle-retry" class="button">Wiederholen</button>
+          <button id="puzzle-next" class="button">Nächste Aufgabe</button>
+          <button id="puzzle-exit" class="button">Beenden</button>
+        </div>
+      </div>
+      <h3>Spielzüge</h3>
+      <div class="clock-list-heading"><span>Nr.</span><span>Weiß</span><span>Schwarz</span></div>
+      <div id="move-list"></div>
+    </aside>
+    </div>
+    <button id="new-game" class="button primary new-game" aria-label="Neue Partie" title="Neue Partie">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+    </button>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <h2 id="dialog-title"></h2>
+    <div id="dialog-body"></div>
+    <div id="dialog-actions"></div>
+  </dialog>
+</body>
+</html>
