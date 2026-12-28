@@ -1,5 +1,7 @@
 # Schach
 
+![Screenshot der Schach-Webapp](docs/Schach.png)
+
 Ein lokales Schachbrett für zwei Personen am selben Gerät. Weiße Figuren stehen zur unteren Sitzseite hin richtig herum, schwarze zur gegenüberliegenden Seite. Nach einem Zug wechselt die Zugberechtigung automatisch.
 
 ## Spielen
