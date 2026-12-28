@@ -1,0 +1,583 @@
+{
+  "source": "https://github.com/lichess-org/chess-openings",
+  "license": "CC0-1.0",
+  "note": "Benutzervorlage und redaktionell ergänzte Aufbauten sind in den Varianten gekennzeichnet.",
+  "variants": {
+    "Spanische Partie": {
+      "Berliner Verteidigung": {
+        "name": "Ruy Lopez: Berlin Defense",
+        "eco": "C65",
+        "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O"
+      },
+      "Marshall-Angriff": {
+        "name": "Ruy Lopez: Marshall Attack",
+        "eco": "C89",
+        "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3 d5 9. exd5 Nxd5 10. a4 Bb7"
+      },
+      "Tschigorin-Variante": {
+        "name": "Ruy Lopez: Closed, Chigorin Defense",
+        "eco": "C98",
+        "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 9. h3 Na5 10. Bc2 c5 11. d4 Qc7 12. Nbd2 Nc6 13. dxc5"
+      },
+      "Offene Verteidigung": {
+        "name": "Ruy Lopez: Open",
+        "eco": "C82",
+        "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 b5 7. Bb3 d5 8. dxe5 Be6 9. c3"
+      }
+    },
+    "Königsgambit": {
+      "Angenommenes Königsgambit": {
+        "name": "King's Gambit Accepted",
+        "eco": "C33",
+        "pgn": "1. e4 e5 2. f4 exf4"
+      },
+      "Abgelehntes Königsgambit": {
+        "name": "King's Gambit Declined: Keene Defense",
+        "eco": "C30",
+        "pgn": "1. e4 e5 2. f4 Qh4+ 3. g3 Qe7"
+      },
+      "Kieseritzky-Gambit": {
+        "name": "King's Gambit Accepted: Kieseritzky, Polerio Defense",
+        "eco": "C39",
+        "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Be7"
+      },
+      "Falkbeer-Gegengambit": {
+        "name": "King's Gambit Declined: Falkbeer Countergambit",
+        "eco": "C31",
+        "pgn": "1. e4 e5 2. f4 d5"
+      }
+    },
+    "Königsindische Verteidigung": {
+      "Klassische Variante": {
+        "name": "King's Indian Defense: Orthodox Variation",
+        "eco": "E95",
+        "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nbd7 8. Re1"
+      },
+      "Sämisch-Variante": {
+        "name": "King's Indian Defense: Sämisch Variation",
+        "eco": "E86",
+        "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 e5 7. Nge2 c6"
+      },
+      "Fianchetto-Variante": {
+        "name": "King's Indian Defense: Fianchetto Variation",
+        "eco": "E60",
+        "pgn": "1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3"
+      },
+      "Vierbauernangriff": {
+        "name": "King's Indian Defense: Four Pawns Attack",
+        "eco": "E77",
+        "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. f4"
+      }
+    },
+    "Nimzoindische Verteidigung": {
+      "Rubinstein-System": {
+        "name": "Nimzo-Indian Defense: Rubinstein System",
+        "eco": "E41",
+        "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5"
+      },
+      "Hübner-Variante": {
+        "name": "Nimzo-Indian Defense: Rubinstein System, Hübner Variation",
+        "eco": "E41",
+        "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5 5. Bd3 Nc6 6. Nf3 Bxc3+ 7. bxc3 d6 8. O-O O-O"
+      },
+      "Sämisch-Variante": {
+        "name": "Nimzo-Indian Defense: Sämisch Variation",
+        "eco": "E29",
+        "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5 5. Bd3 Nc6 6. a3 Bxc3+ 7. bxc3 O-O"
+      },
+      "Leningrader Variante": {
+        "name": "Nimzo-Indian Defense: Leningrad Variation",
+        "eco": "E30",
+        "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Bg5"
+      }
+    },
+    "Grünfeld-Indische Verteidigung": {
+      "Austauschvariante": {
+        "name": "Grünfeld Defense: Exchange Variation",
+        "eco": "D85",
+        "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5"
+      },
+      "Russische Variante": {
+        "name": "Grünfeld Defense: Russian Variation",
+        "eco": "D97",
+        "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Nf3 Bg7 5. Qb3 dxc4 6. Qxc4 O-O 7. e4"
+      },
+      "Neo-Grünfeld mit Fianchetto": {
+        "name": "Neo-Grünfeld Defense: Classical Variation",
+        "eco": "D77",
+        "pgn": "1. d4 Nf6 2. Nf3 g6 3. g3 Bg7 4. Bg2 O-O 5. O-O d5 6. c4"
+      }
+    },
+    "Englische Eröffnung": {
+      "Symmetrische Variante": {
+        "name": "English Opening: Symmetrical Variation",
+        "eco": "A35",
+        "pgn": "1. c4 c5 2. Nc3 Nf6 3. Nf3 e5"
+      },
+      "Umgekehrter Sizilianer": {
+        "name": "English Opening: King's English Variation, Reversed Sicilian",
+        "eco": "A21",
+        "pgn": "1. c4 e5 2. Nc3"
+      },
+      "Vier Springer": {
+        "name": "English Opening: Four Knights System, Nimzowitsch Variation",
+        "eco": "A28",
+        "pgn": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. e4"
+      }
+    },
+    "Réti-Eröffnung": {
+      "Anglo-Slawische Variante": {
+        "name": "Réti Opening: Anglo-Slav Variation",
+        "eco": "A14",
+        "pgn": "1. Nf3 d5 2. c4 c6 3. g3 Nf6 4. Bg2 e6 5. b3 Be7 6. Bb2"
+      },
+      "Doppelfianchetto": {
+        "name": "Zukertort Opening: Double Fianchetto Attack",
+        "eco": "A05",
+        "pgn": "1. Nf3 Nf6 2. g3 g6 3. b3 Bg7 4. Bb2 O-O 5. Bg2 d6 6. O-O"
+      }
+    },
+    "Katalanische Eröffnung": {
+      "Offener Katalane": {
+        "name": "Catalan Opening: Open Defense",
+        "eco": "E04",
+        "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. g3 c6 5. Bg2 dxc4"
+      },
+      "Geschlossener Katalane": {
+        "name": "Catalan Opening: Closed",
+        "eco": "E08",
+        "pgn": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 Be7 5. Nf3 O-O 6. O-O Nbd7 7. Qc2 c6 8. Bf4 b6 9. Nbd2 Bb7 10. e4"
+      }
+    },
+    "Londoner System": {
+      "Mit frühem Ld3": {
+        "name": "London System, with Bd3",
+        "eco": "A48",
+        "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Bd3"
+      },
+      "Mit frühem Le2": {
+        "name": "London System, with Be2",
+        "eco": "A48",
+        "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. h3 c5 6. Be2"
+      },
+      "Vergifteter Bauer": {
+        "name": "London System: Poisoned Pawn Variation",
+        "eco": "D02",
+        "pgn": "1. d4 Nf6 2. Nf3 d5 3. Bf4 c5 4. e3 Qb6 5. Nc3"
+      },
+      "Klassischer Aufbau": {
+        "name": "Queen's Pawn Game: London System",
+        "eco": "D02",
+        "pgn": "1. d4 d5 2. Nf3 Nf6 3. Bf4 c5 4. e3 Nc6 5. Nbd2 e6 6. c3"
+      },
+      "Mit frühem c5": {
+        "name": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+        "eco": "D00",
+        "pgn": "1. d4 d5 2. Bf4 c5"
+      },
+      "Mit frühem Db6": {
+        "name": "London System: Poisoned Pawn Variation",
+        "eco": "D02",
+        "pgn": "1. d4 Nf6 2. Nf3 d5 3. Bf4 c5 4. e3 Qb6 5. Nc3"
+      }
+    },
+    "Wiener Partie": {
+      "Wiener Gambit": {
+        "name": "Vienna Game: Vienna Gambit",
+        "eco": "C29",
+        "pgn": "1. e4 e5 2. Nc3 Nf6 3. f4"
+      },
+      "Steinitz-Variante": {
+        "name": "Vienna Game: Vienna Gambit, Steinitz Variation",
+        "eco": "C29",
+        "pgn": "1. e4 e5 2. Nc3 Nf6 3. f4 d5 4. d3"
+      },
+      "Stanley-Variante": {
+        "name": "Vienna Game: Stanley Variation, Monster Declined",
+        "eco": "C27",
+        "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 4. Qh5 Nd6 5. Bb3 Be7"
+      }
+    },
+    "Russische Verteidigung": {
+      "Klassischer Angriff": {
+        "name": "Petrov's Defense: Classical Attack",
+        "eco": "C42",
+        "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4"
+      },
+      "Italienische Variante": {
+        "name": "Petrov's Defense: Italian Variation",
+        "eco": "C42",
+        "pgn": "1. e4 e5 2. Nf3 Nf6 3. Bc4"
+      },
+      "Cochrane-Gambit": {
+        "name": "Petrov's Defense: Cochrane Gambit",
+        "eco": "C42",
+        "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nxf7"
+      }
+    },
+    "Pirc-Verteidigung": {
+      "Klassische Variante": {
+        "name": "Pirc Defense: Classical Variation",
+        "eco": "B08",
+        "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Nf3 Bg7"
+      },
+      "Österreichischer Angriff": {
+        "name": "Pirc Defense: Austrian Attack",
+        "eco": "B09",
+        "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. f4 Bg7 5. Nf3 O-O"
+      },
+      "Byrne-Variante": {
+        "name": "Pirc Defense: Byrne Variation",
+        "eco": "B07",
+        "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Bg5"
+      },
+      "Sämisch-Aufbau": {
+        "name": "Redaktionell ergänzter Aufbau",
+        "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. f3 Bg7"
+      }
+    },
+    "Moderne Verteidigung": {
+      "Awerbach-System": {
+        "name": "Modern Defense: Averbakh System",
+        "eco": "A42",
+        "pgn": "1. d4 g6 2. c4 Bg7 3. Nc3 d6 4. e4"
+      },
+      "Fianchetto-Gambit": {
+        "name": "Modern Defense: Fianchetto Gambit",
+        "eco": "B06",
+        "pgn": "1. e4 g6 2. d4 f5"
+      },
+      "Fianchetto-Aufbau": {
+        "name": "Redaktionell ergänzter Aufbau",
+        "pgn": "1. e4 g6 2. d4 Bg7"
+      }
+    },
+    "Aljechin-Verteidigung": {
+      "Vierbauernangriff": {
+        "name": "Alekhine Defense: Four Pawns Attack",
+        "eco": "B03",
+        "pgn": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. c4 Nb6 5. f4"
+      },
+      "Moderne Variante": {
+        "name": "Alekhine Defense: Modern Variation",
+        "eco": "B04",
+        "pgn": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. Nf3"
+      },
+      "Sämisch-Angriff": {
+        "name": "Alekhine Defense: Sämisch Attack",
+        "eco": "B02",
+        "pgn": "1. e4 Nf6 2. e5 Nd5 3. Nc3"
+      }
+    },
+    "Dänisches Gambit": {
+      "Angenommen": {
+        "name": "Danish Gambit Accepted",
+        "eco": "C21",
+        "pgn": "1. e4 e5 2. d4 exd4 3. c3 dxc3"
+      },
+      "Abgelehnt": {
+        "name": "Danish Gambit Declined: Sörensen Defense",
+        "eco": "C21",
+        "pgn": "1. e4 e5 2. d4 exd4 3. c3 d5"
+      }
+    },
+    "Holländische Verteidigung": {
+      "Leningrader Variante": {
+        "name": "Dutch Defense: Leningrad Variation",
+        "eco": "A87",
+        "pgn": "1. d4 f5 2. c4 Nf6 3. g3 g6 4. Bg2 Bg7 5. Nf3"
+      },
+      "Stonewall": {
+        "name": "Dutch Defense: Stonewall Variation",
+        "eco": "A95",
+        "pgn": "1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d5 7. Nc3 c6"
+      },
+      "Klassisch": {
+        "name": "Dutch Defense: Classical Variation",
+        "eco": "A96",
+        "pgn": "1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d6"
+      }
+    },
+    "Sizilianische Verteidigung": {
+      "Najdorf-Variante": {
+        "name": "Sicilian Defense: Najdorf Variation",
+        "eco": "B98",
+        "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 e6 7. f4 Be7"
+      },
+      "Drachenvariante": {
+        "name": "Sicilian Defense: Dragon Variation",
+        "eco": "B72",
+        "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3"
+      },
+      "Beschleunigter Drache": {
+        "name": "Sicilian Defense: Accelerated Dragon, Maróczy Bind",
+        "eco": "B38",
+        "pgn": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. c4 Bg7 6. Be3"
+      },
+      "Scheveninger Variante": {
+        "name": "Sicilian Defense: Scheveningen Variation",
+        "eco": "B80",
+        "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 d6"
+      },
+      "Taimanow-Variante": {
+        "name": "Sicilian Defense: Taimanov Variation",
+        "eco": "B46",
+        "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nc3 a6"
+      },
+      "Kan-Variante": {
+        "name": "Sicilian Defense: Kan Variation",
+        "eco": "B41",
+        "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 a6"
+      },
+      "Sweschnikow-Variante": {
+        "name": "Sicilian Defense: Lasker-Pelikan Variation, Sveshnikov Variation",
+        "eco": "B33",
+        "pgn": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e5 6. Ndb5 d6 7. Bg5 a6 8. Na3 b5 9. Bxf6 gxf6 10. Nd5 f5"
+      },
+      "Smith-Morra-Gambit": {
+        "name": "Sicilian Defense: Smith-Morra Gambit",
+        "eco": "B21",
+        "pgn": "1. e4 c5 2. d4 cxd4 3. c3"
+      },
+      "Rossolimo-Angriff": {
+        "name": "Sicilian Defense: Nyezhmetdinov-Rossolimo Attack",
+        "eco": "B30",
+        "pgn": "1. e4 c5 2. Nf3 Nc6 3. Bb5"
+      },
+      "Offene Variante": {
+        "name": "Benutzervorlage"
+      },
+      "Alapin-Variante": {
+        "name": "Benutzervorlage"
+      }
+    },
+    "Französische Verteidigung": {
+      "Winawer-Variante": {
+        "name": "French Defense: Winawer Variation",
+        "eco": "C15",
+        "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Bb4"
+      },
+      "Klassische Variante": {
+        "name": "French Defense: Classical Variation",
+        "eco": "C14",
+        "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Be7 5. e5 Nfd7 6. Bxe7 Qxe7"
+      },
+      "Rubinstein-Variante": {
+        "name": "French Defense: Rubinstein Variation",
+        "eco": "C10",
+        "pgn": "1. e4 e6 2. d4 d5 3. Nc3 dxe4"
+      },
+      "Tarrasch-Variante": {
+        "name": "French Defense: Tarrasch Variation",
+        "eco": "C03",
+        "pgn": "1. e4 e6 2. d4 d5 3. Nd2"
+      },
+      "Austauschvariante": {
+        "name": "French Defense: Exchange Variation",
+        "eco": "C01",
+        "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nc3"
+      },
+      "Vorstoßvariante": {
+        "name": "Benutzervorlage"
+      },
+      "Steinitz-Variante": {
+        "name": "Benutzervorlage"
+      }
+    },
+    "Caro-Kann-Verteidigung": {
+      "Austauschvariante": {
+        "name": "Caro-Kann Defense: Exchange Variation",
+        "eco": "B13",
+        "pgn": "1. e4 c6 2. d4 d5 3. exd5"
+      },
+      "Zweispringerangriff": {
+        "name": "Caro-Kann Defense: Two Knights Attack",
+        "eco": "B10",
+        "pgn": "1. e4 c6 2. Nc3 d5 3. Nf3"
+      },
+      "Beschleunigter Panow-Angriff": {
+        "name": "Caro-Kann Defense: Accelerated Panov Attack",
+        "eco": "B10",
+        "pgn": "1. e4 c6 2. c4 d5"
+      },
+      "Vorstoßvariante": {
+        "name": "Benutzervorlage"
+      },
+      "Klassische Variante": {
+        "name": "Benutzervorlage"
+      }
+    },
+    "Italienische Partie": {
+      "Evans-Gambit": {
+        "name": "Italian Game: Evans Gambit",
+        "eco": "C52",
+        "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Ba5 6. O-O d6"
+      },
+      "Fegatello-Angriff": {
+        "name": "Italian Game: Two Knights Defense, Fried Liver Attack",
+        "eco": "C57",
+        "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5 6. Nxf7"
+      },
+      "Ungarische Verteidigung": {
+        "name": "Italian Game: Hungarian Defense",
+        "eco": "C50",
+        "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7"
+      },
+      "Giuoco Piano": {
+        "name": "Benutzervorlage"
+      },
+      "Giuoco Pianissimo": {
+        "name": "Benutzervorlage"
+      },
+      "Zweispringerspiel": {
+        "name": "Benutzervorlage"
+      }
+    },
+    "Damengambit": {
+      "Orthodoxe Verteidigung": {
+        "name": "Queen's Gambit Declined: Orthodox Defense, Bd3 Line",
+        "eco": "D67",
+        "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Rc1 c6 8. Bd3 dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7"
+      },
+      "Slawische Verteidigung": {
+        "name": "Slav Defense",
+        "eco": "D10",
+        "pgn": "1. d4 d5 2. c4 c6 3. Nc3 dxc4"
+      },
+      "Halbslawische Verteidigung": {
+        "name": "Semi-Slav Defense",
+        "eco": "D43",
+        "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6"
+      },
+      "Tarrasch-Verteidigung": {
+        "name": "Tarrasch Defense: Classical Variation, Main Line",
+        "eco": "D34",
+        "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 exd5 5. Nf3 Nc6 6. g3 Nf6 7. Bg2 Be7 8. O-O O-O 9. Bg5 cxd4 10. Nxd4 h6 11. Be3 Re8"
+      },
+      "Abgelehntes Damengambit": {
+        "name": "Benutzervorlage"
+      },
+      "Angenommenes Damengambit": {
+        "name": "Benutzervorlage"
+      },
+      "Slawische Verteidigung (bisher)": {
+        "name": "Benutzervorlage"
+      }
+    },
+    "Skandinavische Verteidigung": {
+      "Moderne Variante": {
+        "name": "Scandinavian Defense: Modern Variation",
+        "eco": "B01",
+        "pgn": "1. e4 d5 2. exd5 Nf6 3. d4"
+      },
+      "Hauptvariante": {
+        "name": "Scandinavian Defense: Main Line",
+        "eco": "B01",
+        "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5"
+      },
+      "Grünfeld-Variante": {
+        "name": "Scandinavian Defense: Grünfeld Variation",
+        "eco": "B01",
+        "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 Bf5 6. Ne5 c6 7. g4"
+      },
+      "Damenrückzug nach a5": {
+        "name": "Scandinavian Defense: Main Line",
+        "eco": "B01",
+        "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5"
+      },
+      "Springervariante": {
+        "name": "Benutzervorlage"
+      },
+      "Damenrückzug nach d8": {
+        "name": "Scandinavian Defense: Valencian Variation",
+        "eco": "B01",
+        "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd8"
+      },
+      "Springerzug 2…Sf6": {
+        "name": "Scandinavian Defense: Modern Variation",
+        "eco": "B01",
+        "pgn": "1. e4 d5 2. exd5 Nf6 3. d4"
+      }
+    },
+    "Schottische Partie": {
+      "Klassische Variante": {
+        "name": "Scotch Game: Classical Variation",
+        "eco": "C45",
+        "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5"
+      },
+      "Mieses-Variante": {
+        "name": "Scotch Game: Mieses Variation",
+        "eco": "C45",
+        "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. e5"
+      },
+      "Schottisches Gambit": {
+        "name": "Italian Game: Scotch Gambit, Max Lange Attack",
+        "eco": "C56",
+        "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d4 exd4 5. e5 d5 6. Bb5 Ne4"
+      }
+    },
+    "Vierspringerspiel": {
+      "Klassische Variante": {
+        "name": "Four Knights Game: Spanish Variation, Classical Variation",
+        "eco": "C48",
+        "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Bc5"
+      },
+      "Spanische Variante": {
+        "name": "Four Knights Game: Spanish Variation",
+        "eco": "C49",
+        "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Bb4 5. O-O O-O 6. d3 Bxc3"
+      },
+      "Schottische Variante": {
+        "name": "Four Knights Game: Scotch Variation",
+        "eco": "C47",
+        "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. d4"
+      }
+    },
+    "Läuferpartie": {
+      "Berliner Verteidigung": {
+        "name": "Bishop's Opening: Berlin Defense",
+        "eco": "C24",
+        "pgn": "1. e4 e5 2. Bc4 Nf6"
+      },
+      "Philidor-Gegenangriff": {
+        "name": "Bishop's Opening: Philidor Counterattack",
+        "eco": "C23",
+        "pgn": "1. e4 e5 2. Bc4 c6"
+      }
+    },
+    "Zweispringerspiel": {
+      "Fegatello-Angriff": {
+        "name": "Italian Game: Two Knights Defense, Fried Liver Attack",
+        "eco": "C57",
+        "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5 6. Nxf7"
+      },
+      "Traxler-Gegenangriff": {
+        "name": "Italian Game: Two Knights Defense, Traxler Counterattack",
+        "eco": "C57",
+        "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 Bc5"
+      }
+    },
+    "Offene Spiele": {
+      "Italienischer Aufbau": {
+        "name": "Benutzervorlage"
+      },
+      "Spanische Partie": {
+        "name": "Benutzervorlage"
+      },
+      "Schottische Partie": {
+        "name": "Benutzervorlage"
+      }
+    },
+    "Klassische Verteidigung gegen d4": {
+      "Damengambit abgelehnt": {
+        "name": "Benutzervorlage"
+      },
+      "Mit Sf3": {
+        "name": "Benutzervorlage"
+      },
+      "Gegen das Londoner System": {
+        "name": "Benutzervorlage"
+      }
+    }
+  }
+}
