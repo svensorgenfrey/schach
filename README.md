@@ -54,3 +54,8 @@ npm test
 ## Lizenz
 
 Dieses Projekt steht unter der GNU General Public License Version 3. Siehe [LICENSE](LICENSE). Für die eingebundene Stockfish-Engine gelten die Lizenzhinweise in `stockfish/`. Die Lichess-Aufgabendaten stehen unter CC0.
+
+
+## Änderungen und Weiterverwendung
+
+Änderungen an diesem Repository nimmt ausschließlich der Inhaber vor. Pull Requests und Issues sind deaktiviert. Herunterladen und Forken ist für alle erlaubt. Eigene Fassungen dürfen unter den Bedingungen der GPLv3 veröffentlicht werden.
